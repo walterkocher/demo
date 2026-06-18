@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Viajes Compartidos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">RutaCompartida</div>
+        <nav>
+            <button id="btn-buscar" class="active">Buscar Viaje</button>
+            <button id="btn-ofrecer">Ofrecer Viaje</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="seccion-buscar" class="form-section active">
+            <h2>¿A dónde vas?</h2>
+            <form id="form-buscar">
+                <input type="text" id="busqueda-origen" placeholder="Origen (ej. Temuco)" required>
+                <input type="text" id="busqueda-destino" placeholder="Destino (ej. Chillán)" required>
+                <input type="date" id="busqueda-fecha" required>
+                <button type="submit" class="btn-primary">Buscar rutas</button>
+            </form>
+        </section>
+
+        <section id="seccion-ofrecer" class="form-section hidden">
+            <h2>Publica tu viaje</h2>
+            <form id="form-ofrecer">
+                <input type="text" id="oferta-origen" placeholder="Desde dónde sales" required>
+                <input type="text" id="oferta-destino" placeholder="Hacia dónde vas" required>
+                <input type="date" id="oferta-fecha" required>
+                <input type="number" id="oferta-asientos" placeholder="Asientos disponibles" min="1" required>
+                <input type="number" id="oferta-precio" placeholder="Aporte por pasajero ($)" required>
+                <button type="submit" class="btn-primary">Publicar viaje</button>
+            </form>
+        </section>
+
+        <section id="resultados">
+            <h3>Viajes Disponibles</h3>
+            <div id="lista-viajes">
+                </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
